@@ -28,5 +28,5 @@
 
 \## 📫 Connect
 
-\[!\[LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat\&logo=linkedin)](https://linkedin.com/in/kondeti-vijaya-durga)
+\(https://linkedin.com/in/kondeti-vijaya-durga)
 
