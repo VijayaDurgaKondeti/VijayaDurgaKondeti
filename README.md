@@ -6,7 +6,7 @@
 
 💻 Passionate about algorithms, problem-solving, and research  
 
-📊 Solved 250+ DSA problems on LeetCode  
+📊 Solved 120+ DSA problems on LeetCode  
 
 🔬 Interested in algorithmic research and large-scale computing  
 
